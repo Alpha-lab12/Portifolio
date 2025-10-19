@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>My Services | Professional Portfolio</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      color: #333;
+      min-height: 100vh;
+      line-height: 1.6;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(255, 255, 255, 0.95);
+      padding: 20px 40px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #667eea;
+      text-decoration: none;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #333;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      padding: 8px 16px;
+      border-radius: 25px;
+    }
+
+    .navbar ul li a:hover {
+      background: #667eea;
+      color: #fff;
+    }
+
+    /* Services Section */
+    .service {
+      max-width: 1200px;
+      margin: 120px auto 60px;
+      padding: 40px 20px;
+    }
+
+    .service-header {
+      text-align: center;
+      margin-bottom: 60px;
+    }
+
+    .service h1 {
+      font-size: 3em;
+      color: #fff;
+      margin-bottom: 15px;
+      text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.3);
+    }
+
+    .service-subtitle {
+      font-size: 1.2em;
+      color: rgba(255, 255, 255, 0.9);
+      max-width: 600px;
+      margin: 0 auto;
+    }
+
+    .service-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+      gap: 40px;
+    }
+
+    .item {
+      background: rgba(255, 255, 255, 0.95);
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 15px 35px rgba(0, 0, 0, 0.1);
+      transition: all 0.4s ease;
+      position: relative;
+      overflow: hidden;
+      text-align: center;
+    }
+
+    .item::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 5px;
+      background: linear-gradient(90deg, #ff6b6b, #4ecdc4, #45b7d1);
+    }
+
+    .item:hover {
+      transform: translateY(-15px) scale(1.02);
+      box-shadow: 0 25px 50px rgba(0, 0, 0, 0.2);
+    }
+
+    .item-icon {
+      font-size: 4em;
+      margin-bottom: 25px;
+      display: inline-block;
+      padding: 20px;
+      border-radius: 50%;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      box-shadow: 0 10px 25px rgba(102, 126, 234, 0.3);
+    }
+
+    .item h3 {
+      color: #2c3e50;
+      font-size: 1.8em;
+      margin-bottom: 20px;
+      font-weight: 700;
+    }
+
+    .item p {
+      color: #555;
+      font-size: 1.1em;
+      line-height: 1.8;
+      margin-bottom: 25px;
+    }
+
+    .item-features {
+      margin: 25px 0;
+      list-style: none;
+      text-align: left;
+    }
+
+    .item-features li {
+      padding: 12px 0;
+      color: #666;
+      font-size: 1em;
+      border-bottom: 1px solid #f0f0f0;
+      display: flex;
+      align-items: center;
+    }
+
+    .item-features li:last-child {
+      border-bottom: none;
+    }
+
+    .item-features li:before {
+      content: '✓';
+      color: #4ecdc4;
+      font-weight: bold;
+      margin-right: 12px;
+      font-size: 1.2em;
+    }
+
+    .item-cta {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 40px;
+      background: linear-gradient(135deg, #667eea, #764ba2);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+      border: none;
+      cursor: pointer;
+      font-weight: 600;
+      font-size: 1.1em;
+      box-shadow: 0 5px 15px rgba(102, 126, 234, 0.4);
+    }
+
+    .item-cta:hover {
+      background: linear-gradient(135deg, #764ba2, #667eea);
+      transform: translateY(-3px);
+      box-shadow: 0 8px 25px rgba(102, 126, 234, 0.6);
+    }
+
+    /* Service-specific colors */
+    .item:nth-child(1) .item-icon {
+      background: linear-gradient(135deg, #ff6b6b, #ee5a52);
+    }
+
+    .item:nth-child(2) .item-icon {
+      background: linear-gradient(135deg, #4ecdc4, #44a08d);
+    }
+
+    .item:nth-child(3) .item-icon {
+      background: linear-gradient(135deg, #45b7d1, #96c93d);
+    }
+
+    /* Pricing Section */
+    .pricing {
+      background: linear-gradient(135deg, rgba(255, 255, 255, 0.1), rgba(255, 255, 255, 0.05));
+      border-radius: 15px;
+      padding: 25px;
+      margin-top: 25px;
+      backdrop-filter: blur(10px);
+    }
+
+    .price {
+      font-size: 2.5em;
+      color: #2c3e50;
+      font-weight: bold;
+      margin: 10px 0;
+    }
+
+    .price-duration {
+      color: #666;
+      font-size: 1em;
+    }
+
+    /* Responsive Design */
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        padding: 15px 20px;
+      }
+
+      .navbar ul {
+        margin-top: 15px;
+        gap: 15px;
+      }
+
+      .service {
+        margin: 100px auto 40px;
+        padding: 20px 15px;
+      }
+
+      .service h1 {
+        font-size: 2.2em;
+      }
+
+      .service-items {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .item {
+        padding: 30px 20px;
+      }
+
+      .item-icon {
+        font-size: 3em;
+        padding: 15px;
+      }
+    }
+
+    /* Animation */
+    @keyframes fadeInUp {
+      from {
+        opacity: 0;
+        transform: translateY(40px);
+      }
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .item {
+      animation: fadeInUp 0.8s ease forwards;
+    }
+
+    .item:nth-child(1) { animation-delay: 0.1s; }
+    .item:nth-child(2) { animation-delay: 0.2s; }
+    .item:nth-child(3) { animation-delay: 0.3s; }
+
+    /* Footer */
+    .footer {
+      text-align: center;
+      padding: 40px 20px;
+      color: rgba(255, 255, 255, 0.8);
+      margin-top: 60px;
+    }
+
+    .footer p {
+      font-size: 1em;
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#" class="logo">Portfolio.</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="service.html">Services</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="service" class="service">
+    <div class="service-header">
+      <h1>My Services</h1>
+      <p class="service-subtitle">Professional solutions tailored to meet your digital needs. Quality work delivered on time.</p>
+    </div>
+
+    <div class="service-items">
+      <!-- Website Development -->
+      <div class="item">
+        <div class="item-icon">
+          <i class='bx bx-code-alt'></i>
+        </div>
+        <h3>Website Development</h3>
+        <p>Building powerful, responsive websites from the ground up using modern technologies including HTML, CSS, JavaScript, and Laravel with MySQL database integration.</p>
+        
+        <ul class="item-features">
+          <li>Custom Website Design & Development</li>
+          <li>Frontend & Backend Development</li>
+          <li>Database Design & Management</li>
+        </ul>
+
+      </div>
+
+      <!-- Graphics Design -->
+      <div class="item">
+        <div class="item-icon">
+          <i class='bx bx-palette'></i>
+        </div>
+        <h3>Graphics Design</h3>
+        <p>Creating stunning visual designs that capture attention and communicate your brand message effectively across all platforms and devices.</p>
+        
+        <ul class="item-features">
+          <li>Logo </li>
+          <li>Social Media Graphics & Banners</li>
+          <li>Business Cards</li>
+        </ul>
+      </div>
+
+      <!-- Online Services Applications -->
+      <div class="item">
+        <div class="item-icon">
+          <i class='bx bx-globe'></i>
+        </div>
+        <h3>Online Services Applications</h3>
+        <p>Developing custom web applications and online service platforms that automate processes and provide seamless digital experiences for your users.</p>
+        
+        <ul class="item-features">
+          <li>Erita Online Services</li>
+          <li>Universities application</li>
+                    <li>Heslb Online applications</li>
+
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer">
+      <p>© 2024 Emmanuel Alphonce. All rights reserved. | Ready to bring your ideas to life!</p>
+    </div>
+  </section>
+
+  <script>
+    // Smooth scrolling for navigation
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          target.scrollIntoView({
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+
+    // Interactive CTA buttons
+    document.querySelectorAll('.item-cta').forEach(button => {
+      button.addEventListener('click', function() {
+        const serviceName = this.closest('.item').querySelector('h3').textContent;
+        const price = this.closest('.item').querySelector('.price').textContent;
+        
+        // Create a custom modal effect
+        const modal = document.createElement('div');
+        modal.style.cssText = `
+          position: fixed;
+          top: 0;
+          left: 0;
+          width: 100%;
+          height: 100%;
+          background: rgba(0,0,0,0.8);
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          z-index: 2000;
+        `;
+        
+        modal.innerHTML = `
+          <div style="
+            background: white; 
+            padding: 40px; 
+            border-radius: 20px; 
+            text-align: center;
+            max-width: 400px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.3);
+          ">
+            <h3 style="color: #667eea; margin-bottom: 15px;">Great Choice!</h3>
+            <p style="margin-bottom: 25px; color: #555;">You've selected <strong>${serviceName}</strong> starting at <strong>${price}</strong>. I'll contact you within 24 hours to discuss your project requirements.</p>
+            <button onclick="this.closest('div').parentElement.remove()" style="
+              background: #667eea; 
+              color: white; 
+              border: none; 
+              padding: 12px 30px; 
+              border-radius: 25px; 
+              cursor: pointer;
+              font-weight: 600;
+            ">Close</button>
+          </div>
+        `;
+        
+        document.body.appendChild(modal);
+      });
+    });
+
+    // Scroll animation
+    const observerOptions = {
+      threshold: 0.1,
+      rootMargin: '0px 0px -50px 0px'
+    };
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.style.opacity = '1';
+          entry.target.style.transform = 'translateY(0)';
+        }
+      });
+    }, observerOptions);
+
+    // Observe service items
+    document.querySelectorAll('.item').forEach(item => {
+      item.style.opacity = '0';
+      item.style.transform = 'translateY(40px)';
+      item.style.transition = 'all 0.8s ease';
+      observer.observe(item);
+    });
+  </script>
+</body>
+</html>

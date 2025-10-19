@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Development of Personal Portfolio | Alpha01</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0077cc;
+      padding: 20px 40px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .navbar ul li.active a,
+    .navbar ul li a:hover {
+      color: #ffdd57;
+    }
+
+    /* Portfolio Section */
+    #portfolio {
+      background-color: #ffffff;
+      max-width: 1000px;
+      margin: 60px auto;
+      padding: 40px;
+      border-radius: 12px;
+      box-shadow: 0 6px 16px rgba(0, 0, 0, 0.1);
+    }
+
+    #portfolio h2 {
+      text-align: center;
+      color: #0077cc;
+      font-size: 2.5em;
+      margin-bottom: 30px;
+      border-bottom: 3px solid #00aaff;
+      display: inline-block;
+      padding-bottom: 10px;
+    }
+
+    #portfolio ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    #portfolio li {
+      background-color: #e6f7ff;
+      margin-bottom: 20px;
+      padding: 20px;
+      border-left: 5px solid #00aaff;
+      border-radius: 8px;
+      transition: background-color 0.3s ease;
+      font-size: 1.1em;
+      line-height: 1.6;
+    }
+
+    #portfolio li:hover {
+      background-color: #d0efff;
+    }
+
+    #portfolio a {
+      text-decoration: none;
+      color: #0077cc;
+      font-weight: bold;
+    }
+
+    #portfolio a:hover {
+      text-decoration: underline;
+    }
+
+    @media (max-width: 768px) {
+      .navbar {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+
+      .navbar ul {
+        flex-direction: column;
+        gap: 15px;
+        margin-top: 10px;
+      }
+
+      #portfolio {
+        padding: 20px;
+      }
+
+      #portfolio h2 {
+        font-size: 2em;
+      }
+
+      #portfolio li {
+        font-size: 1em;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#" class="logo">Portifolio.</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="service.html">Service</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="portfolio">
+    <h2>My Projects</h2>
+    <ul>
+      <li><a href="https://www.netplay.com" target="_blank">Netplay</a> – A platform for entertainment and enjoying PS3, 4 and 5 games all time</li>
+      <li><a href="https://www.wanasupport.com" target="_blank">WanaSupport</a> – A support hub for community-driven solutions</li>
+      <li><a href="https://www.imyportifolio.com" target="_blank">Portifolio</a> – A community mainly showing works i have already built and those in progress </li>
+
+    </ul>
+  </section>
+</body>
+</html>

@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Development of Personal Portfolio | Alpha01</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Poppins', sans-serif;
+    }
+
+    body {
+      background-color: #f0f4f8;
+      color: #333;
+    }
+
+    a {
+      color: #333;
+      text-decoration: none;
+    }
+
+    .navbar {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      padding: 25px 9%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      z-index: 100;
+      background-color: #0077cc;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 28px;
+      font-weight: 700;
+      color: #fff;
+    }
+
+    .navbar ul {
+      display: flex;
+    }
+
+    .navbar ul li {
+      list-style: none;
+      margin-left: 35px;
+    }
+
+    .navbar ul li a {
+      font-size: 20px;
+      font-weight: 500;
+      color: #fff;
+      transition: 0.5s;
+    }
+
+    .navbar ul li:hover a,
+    .navbar ul li.active a {
+      color: #ffdd57;
+    }
+
+    .Home {
+      display: flex;
+      padding: 120px 9% 60px;
+      align-items: center;
+      min-height: 100vh;
+      background-color: #ffffff;
+    }
+
+    .home-info h1 {
+      font-size: 55px;
+      color: #0077cc;
+    }
+
+    .home-info h2 {
+      font-size: 32px;
+      margin-top: -10px;
+      color: #555;
+    }
+
+    .home-info p {
+      font-size: 16px;
+      margin: 10px 0 25px;
+      line-height: 1.6;
+    }
+
+    .btn-sci {
+      display: flex;
+      align-items: center;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 10px 30px;
+      background: green;
+      border: 2px solid green;
+      border-radius: 40px;
+      box-shadow: 0 0 10px green;
+      font-size: 16px;
+      color: #fff;
+      font-weight: 600;
+      transition: 0.5s;
+    }
+
+    .btn:hover {
+      background: transparent;
+      color: green;
+      box-shadow: none;
+    }
+
+    .sci {
+      margin-left: 20px;
+    }
+
+    .sci a {
+      display: inline-flex;
+      padding: 8px;
+      border: 2px solid green;
+      border-radius: 50%;
+      font-size: 16px;
+      color: green;
+      margin: 0 8px;
+      transition: 0.3s ease;
+    }
+
+    .sci a:hover {
+      background: green;
+      color: #fff;
+      box-shadow: 0 0 10px green;
+    }
+
+    .home-img .img-box {
+      width: 32vw;
+      height: 32vw;
+      border-radius: 50%;
+      background: red;
+      padding: 5px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      overflow: hidden;
+      animation: glowPulse 6s infinite alternate;
+    }
+
+    @keyframes glowPulse {
+      0%   { box-shadow: 0 0 12px 3px limegreen; transform: scale(1); }
+      20%  { box-shadow: 0 0 18px 5px cyan; transform: scale(1.02); }
+      40%  { box-shadow: 0 0 22px 6px blue; transform: scale(1.04); }
+      60%  { box-shadow: 0 0 25px 7px purple; transform: scale(1.05); }
+      80%  { box-shadow: 0 0 28px 7px deeppink; transform: scale(1.04); }
+      100% { box-shadow: 0 0 30px 8px red; transform: scale(1.03); }
+    }
+
+    .img-item {
+      width: 100%;
+      height: 100%;
+      border-radius: 50%;
+      overflow: hidden;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .img-item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      border-radius: 50%;
+      animation: imgPulse 6s infinite alternate;
+    }
+
+    @keyframes imgPulse {
+      0%   { transform: scale(1); }
+      50%  { transform: scale(1.08); }
+      100% { transform: scale(1); }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#" class="logo">Portifolio.</a>
+    <ul>
+      <li class="active"><a href="#">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="service.html">Service</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section class="Home">
+    <div class="home-info">
+      <h1>Emmanuel Alphonce Andrew</h1>
+      <h2>I'm a Frontend and Backend Developer</h2>
+      <p>
+        I build websites, graphics design and online services which has helped me to increase my skills and learn new knowledge as treating customers with different actions or mood
+      </p>
+      <div class="btn-sci">
+        <a href="#" class="btn">Download CV</a>
+        <div class="sci">
+          <a href="#"><i class='bx bxl-github'></i></a>
+          <a href="#"><i class='bx bxl-instagram'></i></a>
+          <a href="#"><i class='bx bxl-linkedin'></i></a>
+        </div>
+      </div>
+    </div>
+
+    <div class="home-img">
+      <div class="img-box">
+        <div class="img-item">
+          <img src="D:\Photo\emma teku.jpg" alt="Emmanuel Alphonce Andrew">
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

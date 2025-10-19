@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Alpha01 | About Me</title>
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      background-color: #f4f4f4;
+      color: #333;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: #0077cc;
+      padding: 20px 40px;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    }
+
+    .logo {
+      font-size: 1.8em;
+      font-weight: bold;
+      color: #fff;
+      text-decoration: none;
+    }
+
+    .navbar ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    .navbar ul li a {
+      text-decoration: none;
+      color: #fff;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+
+    .navbar ul li.active a,
+    .navbar ul li a:hover {
+      color: #ffdd57;
+    }
+
+    /* About Section */
+    .about {
+      padding: 60px 20px;
+      background-color: #ffffff;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: 0 auto;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 40px;
+    }
+
+    .about-img {
+      flex: 1 1 300px;
+      text-align: center;
+    }
+
+    .about-img img {
+      width: 100%;
+      max-width: 300px;
+      border-radius: 10px;
+      box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    }
+
+    .about-info {
+      flex: 2 1 400px;
+    }
+
+    .about-info h1 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      color: #0077cc;
+    }
+
+    .about-info h2 {
+      font-size: 1.5em;
+      margin-bottom: 20px;
+      color: #555;
+    }
+
+    .about-info p {
+      font-size: 1.1em;
+      line-height: 1.6;
+      margin-bottom: 15px;
+    }
+
+    .btn-sci {
+      margin-top: 20px;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 20px;
+    }
+
+    .btn {
+      background-color: #0077cc;
+      color: #fff;
+      padding: 12px 24px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: bold;
+      transition: background-color 0.3s ease;
+    }
+
+    .btn:hover {
+      background-color: #005fa3;
+    }
+
+    .sci a {
+      font-size: 1.5em;
+      color: #0077cc;
+      margin-right: 15px;
+      transition: color 0.3s ease;
+    }
+
+    .sci a:hover {
+      color: #005fa3;
+    }
+
+    @media (max-width: 768px) {
+      .container {
+        flex-direction: column;
+        text-align: center;
+      }
+
+      .about-info {
+        padding: 0 10px;
+      }
+
+      .btn-sci {
+        justify-content: center;
+      }
+    }
+  </style>
+</head>
+<body>
+  <nav class="navbar">
+    <a href="#" class="logo">Portifolio.</a>
+    <ul>
+      <li><a href="index.html">Home</a></li>
+      <li><a href="about.html">About</a></li>
+      <li><a href="project.html">Projects</a></li>
+      <li><a href="service.html">Service</a></li>
+      <li><a href="contact.html">Contact</a></li>
+    </ul>
+  </nav>
+
+  <section id="about" class="about">
+    <div class="container">
+      <div class="about-img">
+        <img src="D:\Photo\emma teku.jpg" alt="Emmanuel Alphonce Andrew" />
+      </div>
+      <div class="about-info">
+        <h1>About Me</h1>
+        <h2>Frontend Developer & Backend Developer || Full Stack Developer.</h2>
+        <p>I'm Emmanuel Alphonce Andrew i have completed diploma studies at Mbeya University of Science and Technology parsued Computer Engineering
+        During studies i succeeded to specialize in website development using HTML, CSS, Flask (Python framework)and MYSQL. Iam now able to build modern, responsive and quality websites and applications with great user experience as i have some of the hosted websites and applications.</p>
+        <p>I am passionate about learning new technologies and improving my skills.</p>
+        <div class="btn-sci">
+          <a href="#" class="btn">Download CV</a>
+          <div class="sci">
+            <a href="#"><i class='bx bxl-github'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-linkedin'></i></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>
